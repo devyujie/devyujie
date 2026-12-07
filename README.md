@@ -11,14 +11,13 @@
 - 🌐 &nbsp;Read more about my projects at [bianyujie.cn](https://bianyujie.cn)
 
 🛠️ &nbsp;**Some agent tools I recommend and am currently using**
-- [Herdr](https://herdr.dev/)
+- [T3 Code](https://t3.codes/)
 - [Codex](https://learn.chatgpt.com/docs/codex/cli#getting-started)
 - [Claude Code](https://claude.com/product/claude-code)
 - [CodeGraph](https://github.com/colbymchenry/codegraph)
 - [Context7](https://context7.com/)
 - [Tavily](tavily.com)
 - [rtk](https://github.com/rtk-ai/rtk)
-- [best-claude-hud](https://github.com/GaoSSR/best-claude-hud)
 
 
 📕 &nbsp;**Latest Blog Posts**
