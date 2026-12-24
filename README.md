@@ -22,6 +22,6 @@
 
 📕 &nbsp;**Latest Blog Posts**
 <!-- BLOG-POST-LIST:START -->
-- [十二天，我用 AI 写了一款 Windows 蓝牙耳机电量查看工具，并沉淀了一套自动开发工作流。](https://bianyujie.cn/Building-EarBuddy-with-an-AI-agent/)
-- [从 xLog 到 Notion + Hexo：折腾是为了更好地躺平](https://bianyujie.cn/From-xLog-to-Notion-Hexo/)
+- [十二天，我用 AI 写了一款 Windows 蓝牙耳机电量查看工具，并沉淀了一套自动开发工作流。](https://www.bianyujie.cn/Building-EarBuddy-with-an-AI-agent/)
+- [从 xLog 到 Notion + Hexo：折腾是为了更好地躺平](https://www.bianyujie.cn/From-xLog-to-Notion-Hexo/)
 <!-- BLOG-POST-LIST:END -->
